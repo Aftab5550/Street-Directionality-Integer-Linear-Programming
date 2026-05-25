@@ -1,0 +1,4 @@
+*.o
+program
+*.out
+.DS_Store
